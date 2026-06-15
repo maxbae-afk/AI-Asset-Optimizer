@@ -1,0 +1,6 @@
+{
+  "name": "AI Asset Optimizer",
+  "description": "A local asset optimization and analysis tool that scans repositories, identifies assets (image, audio, Spine), sets target limits, recommends optimization steps, and processes real optimizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
